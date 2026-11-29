@@ -1,12 +1,20 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-11-29（3 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 9 | [[inbox/2026-11-29-pubmed-43103720|LNA-modified A40s aptamers display improved stability and antitumor activity against glioblastoma stem cells.]] | PubMed | 05_RNA Sequence Design |
+| 5 | [[inbox/2026-11-29-pubmed-43106015|Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions.]] | PubMed | 00_Reviews |
+| 4 | [[inbox/2026-11-29-pubmed-43104951|CircPVT1 promotes multiple myeloma progression by binding to RPS3 and upregulating BZW2 expression.]] | PubMed | 01_RNA Biology |
 
 ## 2026-11-28（8 篇）
 

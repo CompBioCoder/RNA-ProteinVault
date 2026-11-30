@@ -1,7 +1,7 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
@@ -78,16 +78,3 @@ date: 2026-11-29
 | 5 | [[inbox/2026-11-23-pubmed-43067778|Computational modeling of an RNA-peptide world.]] | PubMed | 03_RNA Structure Prediction |
 | 5 | [[inbox/2026-11-23-biorxiv-2026.11.18.767577|Learning RNA secondary structure from chemical probing with MXfold2]] | bioRxiv | 03_RNA Structure Prediction |
 | 4 | [[inbox/2026-11-23-pubmed-43066878|Stress Granule Dysregulation in Neurodegenerative Diseases: From Adaptive Responses to Pathological Protein Aggregation.]] | PubMed | 00_Reviews |
-
-## 2026-11-22（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 19 | [[inbox/2026-11-22-pubmed-43060432|Rēs ipSAE adhūc loquuntur : What the directionality of predicted aligned error in cofolding models can tell us about scoring diverse molecular complexes.]] | PubMed | 04_RNA Structure Assessment |
-| 16 | [[inbox/2026-11-22-pubmed-43060129|RNA accessibility sequencing reveals transcriptome-wide RBP binding and RNA structure.]] | PubMed | 03_RNA Structure Prediction |
-| 15 | [[inbox/2026-11-22-pubmed-43060011|GraPhiT-RBP: Graph Transformers and Residue-Level Cross-Attention for Interpretable RNA-Protein Binding Prediction.]] | PubMed | 02_RNA Structure |
-| 9 | [[inbox/2026-11-22-pubmed-43063916|Predictive RNA-Ligand Binding Free Energy Perturbation through Preparatory Simulations and Polarizable Force Fields.]] | PubMed | 05_RNA Sequence Design |
-| 8 | [[inbox/2026-11-22-pubmed-43060156|Amyloid stability and condensate material properties independently govern the hnRNPA2 condensate to fibril transition.]] | PubMed | 03_RNA Structure Prediction |
-| 6 | [[inbox/2026-11-22-pubmed-43060111|An interplay of multilayered regulatory mechanisms underlies the RNA solubility phase transition during vertebrate oocyte-to-embryo transition.]] | PubMed | 02_RNA Structure |
-| 6 | [[inbox/2026-11-22-pubmed-43063820|Computational design and structural characterization of an AI-assisted circRNA vaccine against Toxoplasma gondii.]] | PubMed | 01_RNA Biology |
-| 5 | [[inbox/2026-11-22-pubmed-43065609|The next frontier of peptide therapeutics: from targeted conjugates (PDC/ODC) to AI-driven safety-by-design.]] | PubMed | 00_Reviews |

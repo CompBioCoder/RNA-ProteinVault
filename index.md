@@ -1,12 +1,18 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-01（1 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 4 | [[inbox/2026-12-01-biorxiv-2026.11.25.768677|A multidimensional benchmark of bulk RNA-seq simulators for task-specific evaluation of simulation fidelity]] | bioRxiv | 09_Datasets & Databases |
 
 ## 2026-11-29（3 篇）
 
@@ -69,12 +75,3 @@ date: 2026-11-30
 | 6 | [[inbox/2026-11-24-pubmed-43072594|RNAbridge: a database of extended non-canonical helices.]] | PubMed | 03_RNA Structure Prediction |
 | 4 | [[inbox/2026-11-24-pubmed-43073026|From Determinants to Condensates: Revisiting the Function of Germ Granules.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-11-24-pubmed-43068728|Natural herbal products suppress hepatocellular carcinoma by inhibiting microRNA-21-5p biogenesis.]] | PubMed | 07_Protein Design |
-
-## 2026-11-23（4 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 8 | [[inbox/2026-11-23-pubmed-43067983|The RNA-binding protein RPS3 accelerates cell cycling via the Wnt/β-catenin signaling pathway in pancreatic cancer.]] | PubMed | 02_RNA Structure |
-| 5 | [[inbox/2026-11-23-pubmed-43067778|Computational modeling of an RNA-peptide world.]] | PubMed | 03_RNA Structure Prediction |
-| 5 | [[inbox/2026-11-23-biorxiv-2026.11.18.767577|Learning RNA secondary structure from chemical probing with MXfold2]] | bioRxiv | 03_RNA Structure Prediction |
-| 4 | [[inbox/2026-11-23-pubmed-43066878|Stress Granule Dysregulation in Neurodegenerative Diseases: From Adaptive Responses to Pathological Protein Aggregation.]] | PubMed | 00_Reviews |

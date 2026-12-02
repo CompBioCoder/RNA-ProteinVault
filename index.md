@@ -1,12 +1,18 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-01
+date: 2026-12-02
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-02（1 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 10 | [[inbox/2026-12-02-biorxiv-2025.12.30.696949|Template-based RNA structure prediction advanced through a blind code competition]] | bioRxiv | 04_RNA Structure Assessment |
 
 ## 2026-12-01（1 篇）
 
@@ -62,16 +68,3 @@ date: 2026-12-01
 | 分 | 论文 | 来源 | 分类 |
 |:-:|---|---|---|
 | 14 | [[inbox/2026-11-25-pubmed-43074123|High-Risk HPVs Rewire the RNA Landscape: Translational Control as a Driver of Cancer.]] | PubMed | 01_RNA Biology |
-
-## 2026-11-24（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 19 | [[inbox/2026-11-24-pubmed-43070155|Reprogramming mRNA localization by targeted RNA-protein interference reveals roles in oncogenesis.]] | PubMed | 01_RNA Biology |
-| 16 | [[inbox/2026-11-24-pubmed-43068716|Dynamic interplay between RNA-binding proteins and non-coding RNAs in glioma.]] | PubMed | 00_Reviews |
-| 16 | [[inbox/2026-11-24-pubmed-43070636|GSP: a multi-scale metric for evaluation of 3D RNA structure predictions.]] | PubMed | 04_RNA Structure Assessment |
-| 8 | [[inbox/2026-11-24-pubmed-43070966|Deep-Learning Predictions of Biomolecular Structures: Persistent Limitations and New Horizons Extended by Explicit Ion Addition.]] | PubMed | 00_Reviews |
-| 7 | [[inbox/2026-11-24-pubmed-43069258|Unconventional DNA architecture in a dopamine-bound aptamer complex.]] | PubMed | 05_RNA Sequence Design |
-| 6 | [[inbox/2026-11-24-pubmed-43072594|RNAbridge: a database of extended non-canonical helices.]] | PubMed | 03_RNA Structure Prediction |
-| 4 | [[inbox/2026-11-24-pubmed-43073026|From Determinants to Condensates: Revisiting the Function of Germ Granules.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-11-24-pubmed-43068728|Natural herbal products suppress hepatocellular carcinoma by inhibiting microRNA-21-5p biogenesis.]] | PubMed | 07_Protein Design |

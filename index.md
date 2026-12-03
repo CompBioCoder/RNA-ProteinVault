@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-02
+date: 2026-12-03
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-03（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 14 | [[inbox/2026-12-03-pubmed-43127788|Spatial-neighbour encoding enables fast RNA 3D structure search.]] | PubMed | 09_Datasets & Databases |
+| 12 | [[inbox/2026-12-03-pubmed-43125155|Discovery of a Linked Fragment That Creates a Potent Half-Site Binder and Functional Antagonist of a Riboswitch RNA.]] | PubMed | 05_RNA Sequence Design |
+| 11 | [[inbox/2026-12-03-pubmed-43130469|TIA1 Attenuates Osteoarthritis Progression by Destabilizing NLRP3 mRNA and Restraining Chondrocyte Inflammasome Activation.]] | PubMed | 01_RNA Biology |
+| 9 | [[inbox/2026-12-03-pubmed-43123053|A Mirror-Image L-RNA Aptamer Targeting Hypoxia-Inducible Factor-1α Promoter G-Quadruplex Potentiates Tumor Radiotherapy In Vivo.]] | PubMed | 05_RNA Sequence Design |
+| 9 | [[inbox/2026-12-03-pubmed-43128572|Benchmarking Virtual Screening Workflows for SARS-CoV-2 NSP14 N7-Methyltransferase: Target-Specific Machine Learning Re-Scoring Improves Retrospective Enrichment of Bisubstrate Inhibitors.]] | PubMed | 04_RNA Structure Assessment |
+| 9 | [[inbox/2026-12-03-pubmed-43125742|RNA-protein dynamics during embryonic genome activation in bovine embryos.]] | PubMed | 02_RNA Structure |
+| 8 | [[inbox/2026-12-03-pubmed-43126856|FMRP modulates stress granule remodelling in cancer cells via G3BP1.]] | PubMed | 01_RNA Biology |
+| 7 | [[inbox/2026-12-03-pubmed-43130474|Allostery in Protein-Nucleic Acid Complexes: Computational Approaches and Opportunities for Drug Discovery.]] | PubMed | 00_Reviews |
 
 ## 2026-12-02（1 篇）
 
@@ -62,9 +75,3 @@ date: 2026-12-02
 | 8 | [[inbox/2026-11-26-arxiv-2611.33812|KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design]] | arXiv | 05_RNA Sequence Design |
 | 7 | [[inbox/2026-11-26-pubmed-43079253|Extracellular cold-inducible RNA-binding protein in renal ischemia-reperfusion injury and its progression to chronic kidney disease.]] | PubMed | 00_Reviews |
 | 6 | [[inbox/2026-11-26-pubmed-43081946|Nucleic acid 3D structure search and alignment with GTalign.]] | PubMed | 09_Datasets & Databases |
-
-## 2026-11-25（1 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 14 | [[inbox/2026-11-25-pubmed-43074123|High-Risk HPVs Rewire the RNA Landscape: Translational Control as a Driver of Cancer.]] | PubMed | 01_RNA Biology |

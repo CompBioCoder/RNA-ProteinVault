@@ -1,12 +1,19 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-03
+date: 2026-12-04
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-04（2 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 6 | [[inbox/2026-12-04-arxiv-2612.04736|YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction]] | arXiv | 09_Datasets & Databases |
+| 4 | [[inbox/2026-12-04-arxiv-2612.03343|HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design]] | arXiv | 02_RNA Structure |
 
 ## 2026-12-03（8 篇）
 
@@ -62,16 +69,3 @@ date: 2026-12-03
 | 7 | [[inbox/2026-11-27-pubmed-43095902|Universal 3D motif dynamics in RNA: the A-minor switch.]] | PubMed | 02_RNA Structure |
 | 4 | [[inbox/2026-11-27-pubmed-43094351|Biophysical behavior of phase-separated biological macromolecules under stress in plants: recent updates and future perspectives.]] | PubMed | 00_Reviews |
 | 4 | [[inbox/2026-11-27-pubmed-43089970|Synergistic Epigenetic and Post-Transcriptional Regulation of Alveolar Bone Resorption.]] | PubMed | 00_Reviews |
-
-## 2026-11-26（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 28 | [[inbox/2026-11-26-pubmed-43081926|HARP-RPA: Interface-Aware HeteroPairFormer for Protein-RNA Binding Affinity Prediction.]] | PubMed | 03_RNA Structure Prediction |
-| 11 | [[inbox/2026-11-26-pubmed-43079124|Energy metabolism-related functional modules are enriched among RBPs binding near pseudouridylated mRNA sites.]] | PubMed | 09_Datasets & Databases |
-| 10 | [[inbox/2026-11-26-pubmed-43080546|Atorvastatin-induced neuroprotection against NMDA-induced retinal excitotoxicity: association with altered retinal PPARα and PPARγ expression.]] | PubMed | 04_RNA Structure Assessment |
-| 9 | [[inbox/2026-11-26-biorxiv-2026.11.20.768169|Structural and Biophysical Basis of the First DNA Aptamer Targeting the Dynamic p47 Adaptor of the p97 AAA+ Machine]] | bioRxiv | 05_RNA Sequence Design |
-| 8 | [[inbox/2026-11-26-pubmed-43081549|An Orthogonal Computational Framework Identifies a Conserved RNA Motif in the SARS-CoV-2 Spike Gene.]] | PubMed | 04_RNA Structure Assessment |
-| 8 | [[inbox/2026-11-26-arxiv-2611.33812|KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design]] | arXiv | 05_RNA Sequence Design |
-| 7 | [[inbox/2026-11-26-pubmed-43079253|Extracellular cold-inducible RNA-binding protein in renal ischemia-reperfusion injury and its progression to chronic kidney disease.]] | PubMed | 00_Reviews |
-| 6 | [[inbox/2026-11-26-pubmed-43081946|Nucleic acid 3D structure search and alignment with GTalign.]] | PubMed | 09_Datasets & Databases |

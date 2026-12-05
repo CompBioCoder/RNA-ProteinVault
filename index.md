@@ -1,12 +1,22 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-04
+date: 2026-12-05
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-05（5 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 11 | [[inbox/2026-12-05-pubmed-43135854|Beyond translation: does the predicted Arabidopsis tRNA-RBPome hint potential links between tRNAs and metabolic regulation?]] | PubMed | 01_RNA Biology |
+| 11 | [[inbox/2026-12-05-pubmed-43134195|RUBRIC: rapid quality assessment tool for RNA 3D structures.]] | PubMed | 04_RNA Structure Assessment |
+| 5 | [[inbox/2026-12-05-pubmed-43134233|High-resolution cryo-EM of ribosomes in mammalian neurons.]] | PubMed | 02_RNA Structure |
+| 4 | [[inbox/2026-12-05-pubmed-43138133|Phosphomimetic Modification Selectively Reshapes the Pressure-Temperature-Dependent Free-Energy Landscape of Fused in Sarcoma Condensation and Suppresses Liquid-to-Solid Conversion.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-05-pubmed-43134610|Segmental Acceleration in Protein Condensates.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-04（2 篇）
 
@@ -60,12 +70,3 @@ date: 2026-12-04
 | 4 | [[inbox/2026-11-28-pubmed-43102932|Nanos remodels Drosophila germ granules into multiphase condensates for germ cell specification.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-11-28-pubmed-43098556|RNA manipulation for synthetic biology: from molecular tools to programmable cellular systems.]] | PubMed | 00_Reviews |
 | 4 | [[inbox/2026-11-28-pubmed-43101233|The Role of Cold-Inducible RNA-Binding Protein in Myocardial Infarction: From a Stress Sensor to an Amplifier of Sterile Inflammation.]] | PubMed | 01_RNA Biology |
-
-## 2026-11-27（4 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 9 | [[inbox/2026-11-27-pubmed-43094263|Beyond mRNA vaccines: the expanding landscape of RNA therapeutics in oncology.]] | PubMed | 00_Reviews |
-| 7 | [[inbox/2026-11-27-pubmed-43095902|Universal 3D motif dynamics in RNA: the A-minor switch.]] | PubMed | 02_RNA Structure |
-| 4 | [[inbox/2026-11-27-pubmed-43094351|Biophysical behavior of phase-separated biological macromolecules under stress in plants: recent updates and future perspectives.]] | PubMed | 00_Reviews |
-| 4 | [[inbox/2026-11-27-pubmed-43089970|Synergistic Epigenetic and Post-Transcriptional Regulation of Alveolar Bone Resorption.]] | PubMed | 00_Reviews |

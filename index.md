@@ -1,7 +1,7 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-05
+date: 2026-12-06
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
@@ -57,16 +57,3 @@ date: 2026-12-05
 | 9 | [[inbox/2026-11-29-pubmed-43103720|LNA-modified A40s aptamers display improved stability and antitumor activity against glioblastoma stem cells.]] | PubMed | 05_RNA Sequence Design |
 | 5 | [[inbox/2026-11-29-pubmed-43106015|Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions.]] | PubMed | 00_Reviews |
 | 4 | [[inbox/2026-11-29-pubmed-43104951|CircPVT1 promotes multiple myeloma progression by binding to RPS3 and upregulating BZW2 expression.]] | PubMed | 01_RNA Biology |
-
-## 2026-11-28（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 15 | [[inbox/2026-11-28-pubmed-43100448|High-throughput identification of changes in cellular localization for RNA-binding proteins during adenovirus infection reveals viral harnessing of nuclear speckles.]] | PubMed | 01_RNA Biology |
-| 8 | [[inbox/2026-11-28-pubmed-43100271|SMSTPred: Protein Language Model Embeddings Predict SAM-Methyltransferase Substrate Specificity and Reveal Metabolite Methyltransferasome Enrichment in Plants and Actinomycetota.]] | PubMed | 03_RNA Structure Prediction |
-| 4 | [[inbox/2026-11-28-pubmed-43100703|Development of a high-throughput protein array to discover selective dsRNA binding domain interactions.]] | PubMed | 02_RNA Structure |
-| 4 | [[inbox/2026-11-28-pubmed-43100689|Human Endogenous Retrovirus K RNA triggers cytoplasmic TDP-43 aggregation by initiating pathological nuclear condensates.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-11-28-pubmed-43100788|Integrated Multi-omics Mapping of Monocrotophos-induced Neurotoxicity: Quercetin-mediated Restoration of Molecular Homeostasis in SH-SY5Y Cells.]] | PubMed | 02_RNA Structure |
-| 4 | [[inbox/2026-11-28-pubmed-43102932|Nanos remodels Drosophila germ granules into multiphase condensates for germ cell specification.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-11-28-pubmed-43098556|RNA manipulation for synthetic biology: from molecular tools to programmable cellular systems.]] | PubMed | 00_Reviews |
-| 4 | [[inbox/2026-11-28-pubmed-43101233|The Role of Cold-Inducible RNA-Binding Protein in Myocardial Infarction: From a Stress Sensor to an Amplifier of Sterile Inflammation.]] | PubMed | 01_RNA Biology |

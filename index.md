@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-08
+date: 2026-12-09
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-09（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 44 | [[inbox/2026-12-09-pubmed-43152659|RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations.]] | PubMed | 05_RNA Sequence Design |
+| 26 | [[inbox/2026-12-09-pubmed-43149754|De novo design of RNA and nucleoprotein complexes.]] | PubMed | 03_RNA Structure Prediction |
+| 18 | [[inbox/2026-12-09-arxiv-2612.12434|RiboLoop: A parameter-efficient and interpretable RNA foundation Model]] | arXiv | 03_RNA Structure Prediction |
+| 15 | [[inbox/2026-12-09-pubmed-43151367|RNA-binding proteins in ferroptosis: molecular mechanisms, disease functions, and translational perspectives.]] | PubMed | 00_Reviews |
+| 11 | [[inbox/2026-12-09-pubmed-43149755|Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.]] | PubMed | 05_RNA Sequence Design |
+| 9 | [[inbox/2026-12-09-pubmed-43145422|PepRNA-DB: an experiment-resolved database of peptide-based nucleic acid delivery.]] | PubMed | 09_Datasets & Databases |
+| 8 | [[inbox/2026-12-09-arxiv-2612.13014|Auto-Evolved Kits for Nucleic Acid Design]] | arXiv | 05_RNA Sequence Design |
+| 7 | [[inbox/2026-12-09-pubmed-43150682|PUF60 Promotes Immunosuppressive Tumor Microenvironment Through POMC Upregulation in Non-Small Cell Lung Cancer.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-05（5 篇）
 
@@ -43,9 +56,3 @@ date: 2026-12-08
 | 分 | 论文 | 来源 | 分类 |
 |:-:|---|---|---|
 | 10 | [[inbox/2026-12-02-biorxiv-2025.12.30.696949|Template-based RNA structure prediction advanced through a blind code competition]] | bioRxiv | 04_RNA Structure Assessment |
-
-## 2026-12-01（1 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 4 | [[inbox/2026-12-01-biorxiv-2026.11.25.768677|A multidimensional benchmark of bulk RNA-seq simulators for task-specific evaluation of simulation fidelity]] | bioRxiv | 09_Datasets & Databases |

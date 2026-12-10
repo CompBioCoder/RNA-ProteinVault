@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-09
+date: 2026-12-10
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-10（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 9 | [[inbox/2026-12-10-pubmed-43159270|Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element.]] | PubMed | 01_RNA Biology |
+| 8 | [[inbox/2026-12-10-pubmed-43159229|Calcified annulus fibrosus tissue-derived extracellular vesicles promote intervertebral disc degeneration via GCAG-motif miRNAs delivery.]] | PubMed | 02_RNA Structure |
+| 8 | [[inbox/2026-12-10-pubmed-43155479|GEPMC-Loc: a dynamic gated ensemble network fusing pre-trained language models and multi-scale convolution for RNA subcellular localization.]] | PubMed | 06_Protein Prediction |
+| 7 | [[inbox/2026-12-10-pubmed-43160552|Making Every Cell Count: A Scoping Review of Markers, Methods, and Reporting Standards in Retinal Ganglion Cell Quantification.]] | PubMed | 00_Reviews |
+| 7 | [[inbox/2026-12-10-pubmed-43155905|RNA-Binding Motif Proteins (RBMs) in Neuroprotection: Mechanisms and Research Progress.]] | PubMed | 00_Reviews |
+| 5 | [[inbox/2026-12-10-pubmed-43160648|Spatial organization of a cyanobacterial transcriptome.]] | PubMed | 02_RNA Structure |
+| 4 | [[inbox/2026-12-10-pubmed-43155861|Microbial metabolites excite enteric neuronal GPR41-DHX9 signaling to mediate the crosstalk between serotonergic neurons and intestinal stem cells.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-10-pubmed-43159243|Protocol for targeted large-scale chromosomal deletions using CRISPR-Cas9 in the plant pathogenic Fusarium oxysporum.]] | PubMed | 05_RNA Sequence Design |
 
 ## 2026-12-09（8 篇）
 
@@ -50,9 +63,3 @@ date: 2026-12-09
 | 9 | [[inbox/2026-12-03-pubmed-43125742|RNA-protein dynamics during embryonic genome activation in bovine embryos.]] | PubMed | 02_RNA Structure |
 | 8 | [[inbox/2026-12-03-pubmed-43126856|FMRP modulates stress granule remodelling in cancer cells via G3BP1.]] | PubMed | 01_RNA Biology |
 | 7 | [[inbox/2026-12-03-pubmed-43130474|Allostery in Protein-Nucleic Acid Complexes: Computational Approaches and Opportunities for Drug Discovery.]] | PubMed | 00_Reviews |
-
-## 2026-12-02（1 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 10 | [[inbox/2026-12-02-biorxiv-2025.12.30.696949|Template-based RNA structure prediction advanced through a blind code competition]] | bioRxiv | 04_RNA Structure Assessment |

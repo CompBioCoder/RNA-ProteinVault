@@ -1,12 +1,23 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-10
+date: 2026-12-11
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-11（6 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 29 | [[inbox/2026-12-11-pubmed-43168461|RPcontact: improving RNA-protein contact prediction using language models.]] | PubMed | 03_RNA Structure Prediction |
+| 10 | [[inbox/2026-12-11-pubmed-43161311|A high-resolution RNA interaction atlas of Arabidopsis TUDOR STAPHYLOCOCCAL NUCLEASE1 by in vivo iCLIP.]] | PubMed | 02_RNA Structure |
+| 9 | [[inbox/2026-12-11-pubmed-43164844|Benchmarking tools for identification of rRNA modifications in Escherichia coli using Oxford Nanopore direct RNA sequencing.]] | PubMed | 02_RNA Structure |
+| 4 | [[inbox/2026-12-11-biorxiv-2026.01.02.697351|An anti-aggregation rather than phase-separating region of the SGS3 N-terminal IDR facilitates endogenous secondary siRNA biogenesis]] | bioRxiv | 01_RNA Biology |
+| 4 | [[inbox/2026-12-11-pubmed-43165925|Considering the host cell in AI-guided sequence design.]] | PubMed | 00_Reviews |
+| 4 | [[inbox/2026-12-11-pubmed-43167150|Molecular chaperoning of biomolecular condensation by karyopherin-βs.]] | PubMed | 00_Reviews |
 
 ## 2026-12-10（8 篇）
 
@@ -50,16 +61,3 @@ date: 2026-12-10
 |:-:|---|---|---|
 | 6 | [[inbox/2026-12-04-arxiv-2612.04736|YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction]] | arXiv | 09_Datasets & Databases |
 | 4 | [[inbox/2026-12-04-arxiv-2612.03343|HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design]] | arXiv | 02_RNA Structure |
-
-## 2026-12-03（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 14 | [[inbox/2026-12-03-pubmed-43127788|Spatial-neighbour encoding enables fast RNA 3D structure search.]] | PubMed | 09_Datasets & Databases |
-| 12 | [[inbox/2026-12-03-pubmed-43125155|Discovery of a Linked Fragment That Creates a Potent Half-Site Binder and Functional Antagonist of a Riboswitch RNA.]] | PubMed | 05_RNA Sequence Design |
-| 11 | [[inbox/2026-12-03-pubmed-43130469|TIA1 Attenuates Osteoarthritis Progression by Destabilizing NLRP3 mRNA and Restraining Chondrocyte Inflammasome Activation.]] | PubMed | 01_RNA Biology |
-| 9 | [[inbox/2026-12-03-pubmed-43123053|A Mirror-Image L-RNA Aptamer Targeting Hypoxia-Inducible Factor-1α Promoter G-Quadruplex Potentiates Tumor Radiotherapy In Vivo.]] | PubMed | 05_RNA Sequence Design |
-| 9 | [[inbox/2026-12-03-pubmed-43128572|Benchmarking Virtual Screening Workflows for SARS-CoV-2 NSP14 N7-Methyltransferase: Target-Specific Machine Learning Re-Scoring Improves Retrospective Enrichment of Bisubstrate Inhibitors.]] | PubMed | 04_RNA Structure Assessment |
-| 9 | [[inbox/2026-12-03-pubmed-43125742|RNA-protein dynamics during embryonic genome activation in bovine embryos.]] | PubMed | 02_RNA Structure |
-| 8 | [[inbox/2026-12-03-pubmed-43126856|FMRP modulates stress granule remodelling in cancer cells via G3BP1.]] | PubMed | 01_RNA Biology |
-| 7 | [[inbox/2026-12-03-pubmed-43130474|Allostery in Protein-Nucleic Acid Complexes: Computational Approaches and Opportunities for Drug Discovery.]] | PubMed | 00_Reviews |

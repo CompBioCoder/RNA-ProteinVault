@@ -1,12 +1,18 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-11
+date: 2026-12-12
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-12（1 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 8 | [[inbox/2026-12-12-biorxiv-2026.12.05.771564|BurstKin: a local burst-model representation for RNA velocity]] | bioRxiv | 09_Datasets & Databases |
 
 ## 2026-12-11（6 篇）
 
@@ -54,10 +60,3 @@ date: 2026-12-11
 | 5 | [[inbox/2026-12-05-pubmed-43134233|High-resolution cryo-EM of ribosomes in mammalian neurons.]] | PubMed | 02_RNA Structure |
 | 4 | [[inbox/2026-12-05-pubmed-43138133|Phosphomimetic Modification Selectively Reshapes the Pressure-Temperature-Dependent Free-Energy Landscape of Fused in Sarcoma Condensation and Suppresses Liquid-to-Solid Conversion.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-05-pubmed-43134610|Segmental Acceleration in Protein Condensates.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-04（2 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 6 | [[inbox/2026-12-04-arxiv-2612.04736|YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction]] | arXiv | 09_Datasets & Databases |
-| 4 | [[inbox/2026-12-04-arxiv-2612.03343|HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design]] | arXiv | 02_RNA Structure |

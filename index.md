@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-12
+date: 2026-12-13
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-13（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 17 | [[inbox/2026-12-13-pubmed-43172214|RNA-binding protein-associated enhancer-promoter RNA interactions link noncoding variants to transcriptional dysregulation.]] | PubMed | 02_RNA Structure |
+| 15 | [[inbox/2026-12-13-pubmed-43177337|Molecular Mechanisms of Long Non-Coding RNAs in Regulating Apoptosis During Pathogenic Microorganism Infection: From ceRNA to RNA-Binding Proteins.]] | PubMed | 00_Reviews |
+| 13 | [[inbox/2026-12-13-pubmed-43169982|A Practical Guide to RNA NMR Spectral Analysis for Undergraduate Students.]] | PubMed | 03_RNA Structure Prediction |
+| 10 | [[inbox/2026-12-13-pubmed-43176567|IGF2BP Family Proteins in Cancer: Post-Transcriptional Control of Metabolic Reprogramming and Ferroptosis.]] | PubMed | 00_Reviews |
+| 9 | [[inbox/2026-12-13-pubmed-43176227|RNA-Binding Proteins as a Proposed Post-Transcriptional Axis Between Obesity and Ovulatory Dysfunction: Evidence, Extrapolation and Testable Hypotheses.]] | PubMed | 00_Reviews |
+| 7 | [[inbox/2026-12-13-pubmed-43169965|Modified thrombin-binding aptamer T3F exhibits antiproliferative activity and promotes M1-associated inflammatory responses in RAW 264.7 cells.]] | PubMed | 05_RNA Sequence Design |
+| 7 | [[inbox/2026-12-13-pubmed-43170639|Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.]] | PubMed | 03_RNA Structure Prediction |
+| 6 | [[inbox/2026-12-13-pubmed-43169916|RNA viral protein structure database: A comprehensive and user-friendly web database for RNA viral protein structures.]] | PubMed | 03_RNA Structure Prediction |
 
 ## 2026-12-12（1 篇）
 
@@ -50,13 +63,3 @@ date: 2026-12-12
 | 9 | [[inbox/2026-12-09-pubmed-43145422|PepRNA-DB: an experiment-resolved database of peptide-based nucleic acid delivery.]] | PubMed | 09_Datasets & Databases |
 | 8 | [[inbox/2026-12-09-arxiv-2612.13014|Auto-Evolved Kits for Nucleic Acid Design]] | arXiv | 05_RNA Sequence Design |
 | 7 | [[inbox/2026-12-09-pubmed-43150682|PUF60 Promotes Immunosuppressive Tumor Microenvironment Through POMC Upregulation in Non-Small Cell Lung Cancer.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-05（5 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 11 | [[inbox/2026-12-05-pubmed-43135854|Beyond translation: does the predicted Arabidopsis tRNA-RBPome hint potential links between tRNAs and metabolic regulation?]] | PubMed | 01_RNA Biology |
-| 11 | [[inbox/2026-12-05-pubmed-43134195|RUBRIC: rapid quality assessment tool for RNA 3D structures.]] | PubMed | 04_RNA Structure Assessment |
-| 5 | [[inbox/2026-12-05-pubmed-43134233|High-resolution cryo-EM of ribosomes in mammalian neurons.]] | PubMed | 02_RNA Structure |
-| 4 | [[inbox/2026-12-05-pubmed-43138133|Phosphomimetic Modification Selectively Reshapes the Pressure-Temperature-Dependent Free-Energy Landscape of Fused in Sarcoma Condensation and Suppresses Liquid-to-Solid Conversion.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-05-pubmed-43134610|Segmental Acceleration in Protein Condensates.]] | PubMed | 01_RNA Biology |

@@ -1,12 +1,21 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-13
+date: 2026-12-14
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-14（4 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 12 | [[inbox/2026-12-14-pubmed-43178413|Exploring RNA conformational diversity and RNA-ligand interaction using CoDNaS-RNA.]] | PubMed | 09_Datasets & Databases |
+| 6 | [[inbox/2026-12-14-pubmed-43178352|Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach.]] | PubMed | 03_RNA Structure Prediction |
+| 5 | [[inbox/2026-12-14-pubmed-43179127|Conservation of extended sequence and structure in the branchpoint-to-3' splice site region upstream of neural microexons.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-14-pubmed-43179085|CRISPR-based antimicrobial strategies against multidrug-resistant Klebsiella pneumoniae.]] | PubMed | 05_RNA Sequence Design |
 
 ## 2026-12-13（8 篇）
 

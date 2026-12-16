@@ -1,12 +1,20 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-15
+date: 2026-12-16
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-16（3 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 5 | [[inbox/2026-12-16-pubmed-43192917|Mapping protein neutral networks from predicted secondary structure.]] | PubMed | 03_RNA Structure Prediction |
+| 4 | [[inbox/2026-12-16-pubmed-43192264|A versatile EF1a-GFP_DAZL-mRuby human iPSC double reporter line to investigate germ cell development and migration.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-16-pubmed-43192629|How RNA shapes tau pathology: potential roles for RNA in the formation of tau aggregates.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-15（8 篇）
 

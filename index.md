@@ -1,12 +1,24 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-16
+date: 2026-12-17
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-17（7 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 12 | [[inbox/2026-12-17-pubmed-43194289|Exploring the Integration of Aptamer-Based N-Terminal Amino-Acid Binders in Next-Generation Protein Sequencing Methodologies.]] | PubMed | 00_Reviews |
+| 8 | [[inbox/2026-12-17-pubmed-43195420|Early spliceosomal complexes: molecular mechanisms of assembly, dynamics, and regulation.]] | PubMed | 00_Reviews |
+| 7 | [[inbox/2026-12-17-pubmed-43196338|KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction.]] | PubMed | 02_RNA Structure |
+| 7 | [[inbox/2026-12-17-pubmed-43197618|RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-17-pubmed-43193503|Activity-dependent release of 5'tRF GluCTC modulates neuronal molecular networks in a human induced pluripotent stem cell-derived neuronal model.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-17-pubmed-43197301|RBM5 impairs Wnt/β-catenin-mediated glycolysis in osteosarcoma by promoting TRIB3 mRNA degradation.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-17-pubmed-43194094|Regulation of biological phase separation by molecular chaperones and related factors in amyotrophic lateral sclerosis.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-16（3 篇）
 
@@ -80,16 +92,3 @@ date: 2026-12-16
 | 5 | [[inbox/2026-12-10-pubmed-43160648|Spatial organization of a cyanobacterial transcriptome.]] | PubMed | 02_RNA Structure |
 | 4 | [[inbox/2026-12-10-pubmed-43155861|Microbial metabolites excite enteric neuronal GPR41-DHX9 signaling to mediate the crosstalk between serotonergic neurons and intestinal stem cells.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-10-pubmed-43159243|Protocol for targeted large-scale chromosomal deletions using CRISPR-Cas9 in the plant pathogenic Fusarium oxysporum.]] | PubMed | 05_RNA Sequence Design |
-
-## 2026-12-09（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 44 | [[inbox/2026-12-09-pubmed-43152659|RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations.]] | PubMed | 05_RNA Sequence Design |
-| 26 | [[inbox/2026-12-09-pubmed-43149754|De novo design of RNA and nucleoprotein complexes.]] | PubMed | 03_RNA Structure Prediction |
-| 18 | [[inbox/2026-12-09-arxiv-2612.12434|RiboLoop: A parameter-efficient and interpretable RNA foundation Model]] | arXiv | 03_RNA Structure Prediction |
-| 15 | [[inbox/2026-12-09-pubmed-43151367|RNA-binding proteins in ferroptosis: molecular mechanisms, disease functions, and translational perspectives.]] | PubMed | 00_Reviews |
-| 11 | [[inbox/2026-12-09-pubmed-43149755|Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.]] | PubMed | 05_RNA Sequence Design |
-| 9 | [[inbox/2026-12-09-pubmed-43145422|PepRNA-DB: an experiment-resolved database of peptide-based nucleic acid delivery.]] | PubMed | 09_Datasets & Databases |
-| 8 | [[inbox/2026-12-09-arxiv-2612.13014|Auto-Evolved Kits for Nucleic Acid Design]] | arXiv | 05_RNA Sequence Design |
-| 7 | [[inbox/2026-12-09-pubmed-43150682|PUF60 Promotes Immunosuppressive Tumor Microenvironment Through POMC Upregulation in Non-Small Cell Lung Cancer.]] | PubMed | 01_RNA Biology |

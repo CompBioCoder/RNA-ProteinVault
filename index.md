@@ -1,12 +1,23 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-18
+date: 2026-12-19
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-19（6 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 16 | [[inbox/2026-12-19-arxiv-2612.27676|Scalable and universal biomolecular inverse folding with ComplexMPNN]] | arXiv | 05_RNA Sequence Design |
+| 15 | [[inbox/2026-12-19-pubmed-43206670|Investigating the temporal recruitment of RNA-binding proteins to nascent intronless transcripts during mRNP formation.]] | PubMed | 01_RNA Biology |
+| 7 | [[inbox/2026-12-19-pubmed-43206128|Higher-order RNA structural motif modules reveal spatial principles of RNA organization and function.]] | PubMed | 02_RNA Structure |
+| 5 | [[inbox/2026-12-19-arxiv-2612.28622|MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space]] | arXiv | 08_AI Methods |
+| 5 | [[inbox/2026-12-19-pubmed-43205463|The role of aptamers in rare genetic diseases: active targeting for gene delivery and aberrant protein inhibition.]] | PubMed | 05_RNA Sequence Design |
+| 4 | [[inbox/2026-12-19-pubmed-43208977|DDX6 regulates FUS condensate formation, size, and material properties.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-18（7 篇）
 
@@ -80,14 +91,3 @@ date: 2026-12-18
 | 分 | 论文 | 来源 | 分类 |
 |:-:|---|---|---|
 | 8 | [[inbox/2026-12-12-biorxiv-2026.12.05.771564|BurstKin: a local burst-model representation for RNA velocity]] | bioRxiv | 09_Datasets & Databases |
-
-## 2026-12-11（6 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 29 | [[inbox/2026-12-11-pubmed-43168461|RPcontact: improving RNA-protein contact prediction using language models.]] | PubMed | 03_RNA Structure Prediction |
-| 10 | [[inbox/2026-12-11-pubmed-43161311|A high-resolution RNA interaction atlas of Arabidopsis TUDOR STAPHYLOCOCCAL NUCLEASE1 by in vivo iCLIP.]] | PubMed | 02_RNA Structure |
-| 9 | [[inbox/2026-12-11-pubmed-43164844|Benchmarking tools for identification of rRNA modifications in Escherichia coli using Oxford Nanopore direct RNA sequencing.]] | PubMed | 02_RNA Structure |
-| 4 | [[inbox/2026-12-11-biorxiv-2026.01.02.697351|An anti-aggregation rather than phase-separating region of the SGS3 N-terminal IDR facilitates endogenous secondary siRNA biogenesis]] | bioRxiv | 01_RNA Biology |
-| 4 | [[inbox/2026-12-11-pubmed-43165925|Considering the host cell in AI-guided sequence design.]] | PubMed | 00_Reviews |
-| 4 | [[inbox/2026-12-11-pubmed-43167150|Molecular chaperoning of biomolecular condensation by karyopherin-βs.]] | PubMed | 00_Reviews |

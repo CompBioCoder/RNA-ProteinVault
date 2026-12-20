@@ -1,12 +1,21 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-19
+date: 2026-12-20
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-20（4 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 15 | [[inbox/2026-12-20-pubmed-43211953|Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models.]] | PubMed | 03_RNA Structure Prediction |
+| 7 | [[inbox/2026-12-20-pubmed-43212600|TIA-1/TIAR in viral infections, a dynamic functional spectrum from antiviral defense to pro-viral subjugation.]] | PubMed | 00_Reviews |
+| 5 | [[inbox/2026-12-20-pubmed-43213279|Carbon Dots Alleviate Dry Eye Disease by Reducing Inflammation and Enhancing Corneal Epithelial Repair via Upregulation of RBPJ.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-20-pubmed-43211461|A novel CELF2 variant associated with developmental and epileptic encephalopathy 97: a case report.]] | PubMed | 00_Reviews |
 
 ## 2026-12-19（6 篇）
 
@@ -85,9 +94,3 @@ date: 2026-12-19
 | 7 | [[inbox/2026-12-13-pubmed-43169965|Modified thrombin-binding aptamer T3F exhibits antiproliferative activity and promotes M1-associated inflammatory responses in RAW 264.7 cells.]] | PubMed | 05_RNA Sequence Design |
 | 7 | [[inbox/2026-12-13-pubmed-43170639|Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.]] | PubMed | 03_RNA Structure Prediction |
 | 6 | [[inbox/2026-12-13-pubmed-43169916|RNA viral protein structure database: A comprehensive and user-friendly web database for RNA viral protein structures.]] | PubMed | 03_RNA Structure Prediction |
-
-## 2026-12-12（1 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 8 | [[inbox/2026-12-12-biorxiv-2026.12.05.771564|BurstKin: a local burst-model representation for RNA velocity]] | bioRxiv | 09_Datasets & Databases |

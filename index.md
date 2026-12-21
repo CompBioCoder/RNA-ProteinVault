@@ -1,12 +1,21 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-20
+date: 2026-12-21
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-21（4 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 15 | [[inbox/2026-12-21-biorxiv-2026.12.17.774848|Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction]] | bioRxiv | 03_RNA Structure Prediction |
+| 6 | [[inbox/2026-12-21-biorxiv-869115|kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9]] | bioRxiv | 05_RNA Sequence Design |
+| 4 | [[inbox/2026-12-21-pubmed-43214549|Dual role for septate junction-mediated cell polarity in stalk morphogenesis.]] | PubMed | 01_RNA Biology |
+| 4 | [[inbox/2026-12-21-pubmed-43216903|Mutant FUS increases m6A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-20（4 篇）
 
@@ -81,16 +90,3 @@ date: 2026-12-20
 | 6 | [[inbox/2026-12-14-pubmed-43178352|Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach.]] | PubMed | 03_RNA Structure Prediction |
 | 5 | [[inbox/2026-12-14-pubmed-43179127|Conservation of extended sequence and structure in the branchpoint-to-3' splice site region upstream of neural microexons.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-14-pubmed-43179085|CRISPR-based antimicrobial strategies against multidrug-resistant Klebsiella pneumoniae.]] | PubMed | 05_RNA Sequence Design |
-
-## 2026-12-13（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 17 | [[inbox/2026-12-13-pubmed-43172214|RNA-binding protein-associated enhancer-promoter RNA interactions link noncoding variants to transcriptional dysregulation.]] | PubMed | 02_RNA Structure |
-| 15 | [[inbox/2026-12-13-pubmed-43177337|Molecular Mechanisms of Long Non-Coding RNAs in Regulating Apoptosis During Pathogenic Microorganism Infection: From ceRNA to RNA-Binding Proteins.]] | PubMed | 00_Reviews |
-| 13 | [[inbox/2026-12-13-pubmed-43169982|A Practical Guide to RNA NMR Spectral Analysis for Undergraduate Students.]] | PubMed | 03_RNA Structure Prediction |
-| 10 | [[inbox/2026-12-13-pubmed-43176567|IGF2BP Family Proteins in Cancer: Post-Transcriptional Control of Metabolic Reprogramming and Ferroptosis.]] | PubMed | 00_Reviews |
-| 9 | [[inbox/2026-12-13-pubmed-43176227|RNA-Binding Proteins as a Proposed Post-Transcriptional Axis Between Obesity and Ovulatory Dysfunction: Evidence, Extrapolation and Testable Hypotheses.]] | PubMed | 00_Reviews |
-| 7 | [[inbox/2026-12-13-pubmed-43169965|Modified thrombin-binding aptamer T3F exhibits antiproliferative activity and promotes M1-associated inflammatory responses in RAW 264.7 cells.]] | PubMed | 05_RNA Sequence Design |
-| 7 | [[inbox/2026-12-13-pubmed-43170639|Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.]] | PubMed | 03_RNA Structure Prediction |
-| 6 | [[inbox/2026-12-13-pubmed-43169916|RNA viral protein structure database: A comprehensive and user-friendly web database for RNA viral protein structures.]] | PubMed | 03_RNA Structure Prediction |

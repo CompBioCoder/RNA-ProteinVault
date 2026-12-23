@@ -1,7 +1,7 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-22
+date: 2026-12-23
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
@@ -74,16 +74,3 @@ date: 2026-12-22
 | 5 | [[inbox/2026-12-16-pubmed-43192917|Mapping protein neutral networks from predicted secondary structure.]] | PubMed | 03_RNA Structure Prediction |
 | 4 | [[inbox/2026-12-16-pubmed-43192264|A versatile EF1a-GFP_DAZL-mRuby human iPSC double reporter line to investigate germ cell development and migration.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-16-pubmed-43192629|How RNA shapes tau pathology: potential roles for RNA in the formation of tau aggregates.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-15（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 13 | [[inbox/2026-12-15-pubmed-43186745|RNA-binding proteins in cancer immunity: a compartment-resolved framework for immune escape, immunotherapy resistance and therapeutic vulnerability.]] | PubMed | 00_Reviews |
-| 9 | [[inbox/2026-12-15-pubmed-43187264|Deaminase-based RNA recording enables high throughput mutational profiling of protein-RNA interactions.]] | PubMed | 01_RNA Biology |
-| 8 | [[inbox/2026-12-15-pubmed-43186579|RNA-binding protein HuR exacerbates neuroinflammation by stabilizing S100B mRNA in reactive astrocytes.]] | PubMed | 01_RNA Biology |
-| 8 | [[inbox/2026-12-15-pubmed-43189063|SpoVG and the Kre-ComK Regulatory Module Orchestrate Production of the EPE Toxin in Bacillus subtilis.]] | PubMed | 01_RNA Biology |
-| 7 | [[inbox/2026-12-15-arxiv-2612.20455|DuplexFlow: Projection-Guided Dual-Frame Flow Matching for RNA 3D Structure Generation]] | arXiv | 01_RNA Biology |
-| 7 | [[inbox/2026-12-15-pubmed-43187676|Unlocking new opportunities for mRNA technology and delivery using artificial intelligence.]] | PubMed | 00_Reviews |
-| 5 | [[inbox/2026-12-15-pubmed-43189260|Artificial intelligence in precision mRNA therapeutics: Towards genomic language models and multi-agent virtual humans.]] | PubMed | 00_Reviews |
-| 4 | [[inbox/2026-12-15-pubmed-43187984|METTL3 and YTHDF1 cooperatively regulate SNAP29 expression to maintain osteogenic homeostasis.]] | PubMed | 01_RNA Biology |

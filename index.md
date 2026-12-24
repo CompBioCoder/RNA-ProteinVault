@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-23
+date: 2026-12-24
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-24（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 22 | [[inbox/2026-12-24-arxiv-2612.35952|Geometric Deep Learning for Molecular Modelling and Design]] | arXiv | 05_RNA Sequence Design |
+| 21 | [[inbox/2026-12-24-pubmed-43226199|A Peptide-Resolved Proteolytic Footprinting Approach for Large-Scale Mapping of Dynamic RNA-Protein Interaction Regions and Conformational States in Living Cells.]] | PubMed | 01_RNA Biology |
+| 14 | [[inbox/2026-12-24-arxiv-2612.36282|OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design]] | arXiv | 09_Datasets & Databases |
+| 12 | [[inbox/2026-12-24-pubmed-43227936|ERα controls the epitranscriptome of breast cancer as an RNA-binding protein.]] | PubMed | 01_RNA Biology |
+| 9 | [[inbox/2026-12-24-pubmed-43231644|Development and application of prime editors assisted by the small RNA-binding protein La in Arabidopsis.]] | PubMed | 03_RNA Structure Prediction |
+| 9 | [[inbox/2026-12-24-pubmed-43222291|Protocol for isolating bacterial RNA-binding proteins from infected macrophages using RNA-interactome capture.]] | PubMed | 01_RNA Biology |
+| 9 | [[inbox/2026-12-24-pubmed-43228197|The RNA-binding protein hnRNP R regulates stress granule organization and disassembly.]] | PubMed | 02_RNA Structure |
+| 8 | [[inbox/2026-12-24-pubmed-43226208|Design, Synthesis, and Antitumor Activity Evaluation of 2-Indolylthiazole-5-Carboxylic Acid Derivatives Targeting TRBP-Mediated mRNA Stability.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-22（1 篇）
 
@@ -66,11 +79,3 @@ date: 2026-12-23
 | 4 | [[inbox/2026-12-17-pubmed-43193503|Activity-dependent release of 5'tRF GluCTC modulates neuronal molecular networks in a human induced pluripotent stem cell-derived neuronal model.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-17-pubmed-43197301|RBM5 impairs Wnt/β-catenin-mediated glycolysis in osteosarcoma by promoting TRIB3 mRNA degradation.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-17-pubmed-43194094|Regulation of biological phase separation by molecular chaperones and related factors in amyotrophic lateral sclerosis.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-16（3 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 5 | [[inbox/2026-12-16-pubmed-43192917|Mapping protein neutral networks from predicted secondary structure.]] | PubMed | 03_RNA Structure Prediction |
-| 4 | [[inbox/2026-12-16-pubmed-43192264|A versatile EF1a-GFP_DAZL-mRuby human iPSC double reporter line to investigate germ cell development and migration.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-16-pubmed-43192629|How RNA shapes tau pathology: potential roles for RNA in the formation of tau aggregates.]] | PubMed | 01_RNA Biology |

@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-24
+date: 2026-12-25
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-25（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 14 | [[inbox/2026-12-25-pubmed-43236676|Re-analysis of CLAP supports prior evidence of PRC2 as an RNA-binding protein.]] | PubMed | 09_Datasets & Databases |
+| 13 | [[inbox/2026-12-25-pubmed-43234582|An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron location.]] | PubMed | 01_RNA Biology |
+| 11 | [[inbox/2026-12-25-pubmed-43236898|A structure- and thermodynamics-guided workflow for converting riboswitches into ratiometric fluorescent sensors for imaging the intracellular folate pool.]] | PubMed | 05_RNA Sequence Design |
+| 8 | [[inbox/2026-12-25-pubmed-43239872|Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.]] | PubMed | 01_RNA Biology |
+| 8 | [[inbox/2026-12-25-pubmed-43239662|SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions.]] | PubMed | 01_RNA Biology |
+| 5 | [[inbox/2026-12-25-pubmed-43234839|A structured RNA balances DEAD-box RNA helicase function in plant alternative splicing control.]] | PubMed | 02_RNA Structure |
+| 5 | [[inbox/2026-12-25-biorxiv-2026.12.09.772473|Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors]] | bioRxiv | 09_Datasets & Databases |
+| 5 | [[inbox/2026-12-25-pubmed-43234317|Chemical Modifications Underlying the Spikevax COVID-19 Vaccine: A Comprehensive Molecular Review of Nineteen Structural and Biochemical Design Features.]] | PubMed | 00_Reviews |
 
 ## 2026-12-24（8 篇）
 
@@ -67,15 +80,3 @@ date: 2026-12-24
 | 4 | [[inbox/2026-12-18-pubmed-43198037|A Transcriptional Reporting System for Sensing Interactions of Small Molecules with Proteins.]] | PubMed | 07_Protein Design |
 | 4 | [[inbox/2026-12-18-pubmed-43198648|Muscleblind-Like Protein 2 Contributes to Cardiac Hypertrophy and Inflammation Through Stabilization of Cox2 mRNA.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-18-pubmed-43201290|Using rational intron engineering to discover guiding principles for synthetic intron design in Chlamydomonas reinhardtii.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-17（7 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 12 | [[inbox/2026-12-17-pubmed-43194289|Exploring the Integration of Aptamer-Based N-Terminal Amino-Acid Binders in Next-Generation Protein Sequencing Methodologies.]] | PubMed | 00_Reviews |
-| 8 | [[inbox/2026-12-17-pubmed-43195420|Early spliceosomal complexes: molecular mechanisms of assembly, dynamics, and regulation.]] | PubMed | 00_Reviews |
-| 7 | [[inbox/2026-12-17-pubmed-43196338|KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction.]] | PubMed | 02_RNA Structure |
-| 7 | [[inbox/2026-12-17-pubmed-43197618|RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-17-pubmed-43193503|Activity-dependent release of 5'tRF GluCTC modulates neuronal molecular networks in a human induced pluripotent stem cell-derived neuronal model.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-17-pubmed-43197301|RBM5 impairs Wnt/β-catenin-mediated glycolysis in osteosarcoma by promoting TRIB3 mRNA degradation.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-17-pubmed-43194094|Regulation of biological phase separation by molecular chaperones and related factors in amyotrophic lateral sclerosis.]] | PubMed | 01_RNA Biology |

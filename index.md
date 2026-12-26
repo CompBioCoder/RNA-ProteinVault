@@ -1,12 +1,19 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-25
+date: 2026-12-26
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-26（2 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 4 | [[inbox/2026-12-26-arxiv-2612.40379|Do What You Say: Towards Verifiable Reasoning for Scientific Editing]] | arXiv | 09_Datasets & Databases |
+| 4 | [[inbox/2026-12-26-arxiv-2612.40388|DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma]] | arXiv | 09_Datasets & Databases |
 
 ## 2026-12-25（8 篇）
 
@@ -68,15 +75,3 @@ date: 2026-12-25
 | 5 | [[inbox/2026-12-19-arxiv-2612.28622|MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space]] | arXiv | 08_AI Methods |
 | 5 | [[inbox/2026-12-19-pubmed-43205463|The role of aptamers in rare genetic diseases: active targeting for gene delivery and aberrant protein inhibition.]] | PubMed | 05_RNA Sequence Design |
 | 4 | [[inbox/2026-12-19-pubmed-43208977|DDX6 regulates FUS condensate formation, size, and material properties.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-18（7 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 8 | [[inbox/2026-12-18-pubmed-43199567|ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling.]] | PubMed | 01_RNA Biology |
-| 7 | [[inbox/2026-12-18-arxiv-2612.25654|Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla]] | arXiv | 03_RNA Structure Prediction |
-| 7 | [[inbox/2026-12-18-pubmed-43199574|TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.]] | PubMed | 01_RNA Biology |
-| 6 | [[inbox/2026-12-18-pubmed-43199630|Principles of fluorinated RNA origami for serum-stable nanodevices.]] | PubMed | 05_RNA Sequence Design |
-| 4 | [[inbox/2026-12-18-pubmed-43198037|A Transcriptional Reporting System for Sensing Interactions of Small Molecules with Proteins.]] | PubMed | 07_Protein Design |
-| 4 | [[inbox/2026-12-18-pubmed-43198648|Muscleblind-Like Protein 2 Contributes to Cardiac Hypertrophy and Inflammation Through Stabilization of Cox2 mRNA.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-18-pubmed-43201290|Using rational intron engineering to discover guiding principles for synthetic intron design in Chlamydomonas reinhardtii.]] | PubMed | 01_RNA Biology |

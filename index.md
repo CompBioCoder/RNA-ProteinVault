@@ -1,12 +1,20 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-26
+date: 2026-12-27
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-27（3 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 6 | [[inbox/2026-12-27-pubmed-43241661|Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1).]] | PubMed | 03_RNA Structure Prediction |
+| 5 | [[inbox/2026-12-27-pubmed-43241219|The Chemical Mechanism of the Twister-Sister Ribozyme.]] | PubMed | 03_RNA Structure Prediction |
+| 5 | [[inbox/2026-12-27-pubmed-43241316|[Construction strategies and challenges of genome editing systems in polyploid plants].]] | PubMed | 00_Reviews |
 
 ## 2026-12-26（2 篇）
 
@@ -64,14 +72,3 @@ date: 2026-12-26
 | 7 | [[inbox/2026-12-20-pubmed-43212600|TIA-1/TIAR in viral infections, a dynamic functional spectrum from antiviral defense to pro-viral subjugation.]] | PubMed | 00_Reviews |
 | 5 | [[inbox/2026-12-20-pubmed-43213279|Carbon Dots Alleviate Dry Eye Disease by Reducing Inflammation and Enhancing Corneal Epithelial Repair via Upregulation of RBPJ.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-20-pubmed-43211461|A novel CELF2 variant associated with developmental and epileptic encephalopathy 97: a case report.]] | PubMed | 00_Reviews |
-
-## 2026-12-19（6 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 16 | [[inbox/2026-12-19-arxiv-2612.27676|Scalable and universal biomolecular inverse folding with ComplexMPNN]] | arXiv | 05_RNA Sequence Design |
-| 15 | [[inbox/2026-12-19-pubmed-43206670|Investigating the temporal recruitment of RNA-binding proteins to nascent intronless transcripts during mRNP formation.]] | PubMed | 01_RNA Biology |
-| 7 | [[inbox/2026-12-19-pubmed-43206128|Higher-order RNA structural motif modules reveal spatial principles of RNA organization and function.]] | PubMed | 02_RNA Structure |
-| 5 | [[inbox/2026-12-19-arxiv-2612.28622|MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space]] | arXiv | 08_AI Methods |
-| 5 | [[inbox/2026-12-19-pubmed-43205463|The role of aptamers in rare genetic diseases: active targeting for gene delivery and aberrant protein inhibition.]] | PubMed | 05_RNA Sequence Design |
-| 4 | [[inbox/2026-12-19-pubmed-43208977|DDX6 regulates FUS condensate formation, size, and material properties.]] | PubMed | 01_RNA Biology |

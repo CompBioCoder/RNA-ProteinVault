@@ -1,12 +1,20 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-27
+date: 2026-12-28
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-28（3 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 21 | [[inbox/2026-12-28-biorxiv-2026.12.07.771142|Improved global accuracy in RNA structure prediction with Nucleo]] | bioRxiv | 05_RNA Sequence Design |
+| 7 | [[inbox/2026-12-28-biorxiv-2026.12.20.775544|US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs]] | bioRxiv | 03_RNA Structure Prediction |
+| 4 | [[inbox/2026-12-28-biorxiv-2026.12.24.776711|Dual-modified mRNAs with streamlined production and attenuated host response]] | bioRxiv | 01_RNA Biology |
 
 ## 2026-12-27（3 篇）
 
@@ -63,12 +71,3 @@ date: 2026-12-27
 | 6 | [[inbox/2026-12-21-biorxiv-869115|kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9]] | bioRxiv | 05_RNA Sequence Design |
 | 4 | [[inbox/2026-12-21-pubmed-43214549|Dual role for septate junction-mediated cell polarity in stalk morphogenesis.]] | PubMed | 01_RNA Biology |
 | 4 | [[inbox/2026-12-21-pubmed-43216903|Mutant FUS increases m6A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-20（4 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 15 | [[inbox/2026-12-20-pubmed-43211953|Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models.]] | PubMed | 03_RNA Structure Prediction |
-| 7 | [[inbox/2026-12-20-pubmed-43212600|TIA-1/TIAR in viral infections, a dynamic functional spectrum from antiviral defense to pro-viral subjugation.]] | PubMed | 00_Reviews |
-| 5 | [[inbox/2026-12-20-pubmed-43213279|Carbon Dots Alleviate Dry Eye Disease by Reducing Inflammation and Enhancing Corneal Epithelial Repair via Upregulation of RBPJ.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-20-pubmed-43211461|A novel CELF2 variant associated with developmental and epileptic encephalopathy 97: a case report.]] | PubMed | 00_Reviews |

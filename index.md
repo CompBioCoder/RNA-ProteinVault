@@ -1,7 +1,7 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-28
+date: 2026-12-29
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
@@ -62,12 +62,3 @@ date: 2026-12-28
 | 分 | 论文 | 来源 | 分类 |
 |:-:|---|---|---|
 | 5 | [[inbox/2026-12-22-biorxiv-2026.12.15.773945|RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations]] | bioRxiv | 02_RNA Structure |
-
-## 2026-12-21（4 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 15 | [[inbox/2026-12-21-biorxiv-2026.12.17.774848|Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction]] | bioRxiv | 03_RNA Structure Prediction |
-| 6 | [[inbox/2026-12-21-biorxiv-869115|kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9]] | bioRxiv | 05_RNA Sequence Design |
-| 4 | [[inbox/2026-12-21-pubmed-43214549|Dual role for septate junction-mediated cell polarity in stalk morphogenesis.]] | PubMed | 01_RNA Biology |
-| 4 | [[inbox/2026-12-21-pubmed-43216903|Mutant FUS increases m6A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.]] | PubMed | 01_RNA Biology |

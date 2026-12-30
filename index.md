@@ -1,12 +1,25 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-29
+date: 2026-12-30
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-30（8 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 20 | [[inbox/2026-12-30-pubmed-43249635|Machine learning-based modeling and molecular dynamics simulations reveal a potential post-transcriptional mechanism of SOX2 autoregulation and suggest competition with HuR.]] | PubMed | 03_RNA Structure Prediction |
+| 12 | [[inbox/2026-12-30-pubmed-43249111|SHAPE-MaP unveils jasmonate-regulated RNA structural remodeling in Arabidopsis.]] | PubMed | 02_RNA Structure |
+| 11 | [[inbox/2026-12-30-pubmed-43242868|From structure to ligand interaction: Established routes and neglected paths in deep learning for RNA.]] | PubMed | 00_Reviews |
+| 9 | [[inbox/2026-12-30-pubmed-43250182|Ribozymes as orthogonal tools for synthetic operon processing in plastids.]] | PubMed | 01_RNA Biology |
+| 8 | [[inbox/2026-12-30-pubmed-43252825|Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA.]] | PubMed | 02_RNA Structure |
+| 7 | [[inbox/2026-12-30-pubmed-43253496|Computational design and in vitro validation of high-affinity anti-PD-L1 DNA aptamers, Apta63, enhancing T cell-mediated cytotoxicity in NSCLC.]] | PubMed | 05_RNA Sequence Design |
+| 7 | [[inbox/2026-12-30-pubmed-43250581|PCAT1 promotes stemness-related phenotypes via ELAVL1-mediated POU5F1B mRNA stabilization and is associated with a reduced anti-PD-1 response in prostate cancer.]] | PubMed | 09_Datasets & Databases |
+| 5 | [[inbox/2026-12-30-pubmed-43249540|Epigenetic regulation of ferroptosis: a bibliometric analysis and oncology-focused narrative synthesis.]] | PubMed | 09_Datasets & Databases |
 
 ## 2026-12-28（3 篇）
 
@@ -56,9 +69,3 @@ date: 2026-12-29
 | 9 | [[inbox/2026-12-24-pubmed-43222291|Protocol for isolating bacterial RNA-binding proteins from infected macrophages using RNA-interactome capture.]] | PubMed | 01_RNA Biology |
 | 9 | [[inbox/2026-12-24-pubmed-43228197|The RNA-binding protein hnRNP R regulates stress granule organization and disassembly.]] | PubMed | 02_RNA Structure |
 | 8 | [[inbox/2026-12-24-pubmed-43226208|Design, Synthesis, and Antitumor Activity Evaluation of 2-Indolylthiazole-5-Carboxylic Acid Derivatives Targeting TRBP-Mediated mRNA Stability.]] | PubMed | 01_RNA Biology |
-
-## 2026-12-22（1 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 5 | [[inbox/2026-12-22-biorxiv-2026.12.15.773945|RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations]] | bioRxiv | 02_RNA Structure |

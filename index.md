@@ -1,12 +1,18 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-30
+date: 2026-12-31
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2026-12-31（1 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 7 | [[inbox/2026-12-31-biorxiv-2025.04.30.651570|Computationally designed RNA aptamers reveal pathological FUS assemblies]] | bioRxiv | 05_RNA Sequence Design |
 
 ## 2026-12-30（8 篇）
 

@@ -1,12 +1,22 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2026-12-31
+date: 2027-01-01
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2027-01-01（5 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 8 | [[inbox/2027-01-01-pubmed-43258650|3'tRNAAsp(GTC)-derived fragment links inflammation to post-transcriptional reprogramming in chondrocytes during osteoarthritis.]] | PubMed | 01_RNA Biology |
+| 8 | [[inbox/2027-01-01-pubmed-43258994|Characterisation of the RNA-Binding Properties of the MRSA β-lactam resistance enzyme PBP2a.]] | PubMed | 01_RNA Biology |
+| 7 | [[inbox/2027-01-01-pubmed-43258968|Regulation of Streptomyces ribonuclease by interaction of RNA aptamers with the RNA component of signal recognition particles.]] | PubMed | 05_RNA Sequence Design |
+| 4 | [[inbox/2027-01-01-pubmed-43261840|Heterotypic Protein Interactions Modulate the Condensate Dynamics and Aggregation of α-Synuclein.]] | PubMed | 02_RNA Structure |
+| 4 | [[inbox/2027-01-01-pubmed-43261283|Mitochondrion-localized pentatricopeptide repeat protein OsPPR9 supports basal immunity and grain development in rice.]] | PubMed | 01_RNA Biology |
 
 ## 2026-12-31（1 篇）
 
@@ -62,16 +72,3 @@ date: 2026-12-31
 | 5 | [[inbox/2026-12-25-pubmed-43234839|A structured RNA balances DEAD-box RNA helicase function in plant alternative splicing control.]] | PubMed | 02_RNA Structure |
 | 5 | [[inbox/2026-12-25-biorxiv-2026.12.09.772473|Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors]] | bioRxiv | 09_Datasets & Databases |
 | 5 | [[inbox/2026-12-25-pubmed-43234317|Chemical Modifications Underlying the Spikevax COVID-19 Vaccine: A Comprehensive Molecular Review of Nineteen Structural and Biochemical Design Features.]] | PubMed | 00_Reviews |
-
-## 2026-12-24（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 22 | [[inbox/2026-12-24-arxiv-2612.35952|Geometric Deep Learning for Molecular Modelling and Design]] | arXiv | 05_RNA Sequence Design |
-| 21 | [[inbox/2026-12-24-pubmed-43226199|A Peptide-Resolved Proteolytic Footprinting Approach for Large-Scale Mapping of Dynamic RNA-Protein Interaction Regions and Conformational States in Living Cells.]] | PubMed | 01_RNA Biology |
-| 14 | [[inbox/2026-12-24-arxiv-2612.36282|OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design]] | arXiv | 09_Datasets & Databases |
-| 12 | [[inbox/2026-12-24-pubmed-43227936|ERα controls the epitranscriptome of breast cancer as an RNA-binding protein.]] | PubMed | 01_RNA Biology |
-| 9 | [[inbox/2026-12-24-pubmed-43231644|Development and application of prime editors assisted by the small RNA-binding protein La in Arabidopsis.]] | PubMed | 03_RNA Structure Prediction |
-| 9 | [[inbox/2026-12-24-pubmed-43222291|Protocol for isolating bacterial RNA-binding proteins from infected macrophages using RNA-interactome capture.]] | PubMed | 01_RNA Biology |
-| 9 | [[inbox/2026-12-24-pubmed-43228197|The RNA-binding protein hnRNP R regulates stress granule organization and disassembly.]] | PubMed | 02_RNA Structure |
-| 8 | [[inbox/2026-12-24-pubmed-43226208|Design, Synthesis, and Antitumor Activity Evaluation of 2-Indolylthiazole-5-Carboxylic Acid Derivatives Targeting TRBP-Mediated mRNA Stability.]] | PubMed | 01_RNA Biology |

@@ -1,12 +1,23 @@
 ---
 title: RNA × Protein 文献雷达
 publish: true
-date: 2027-01-01
+date: 2027-01-02
 ---
 
 每天自动抓取 arXiv / bioRxiv / PubMed，关键词打分后只留最相关的几篇。⭐ = 已标为必读。
 
 → [[starred|必读清单]] · [[topics|分类总览]]
+
+## 2027-01-02（6 篇）
+
+| 分 | 论文 | 来源 | 分类 |
+|:-:|---|---|---|
+| 20 | [[inbox/2027-01-02-arxiv-2612.50359|A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction]] | arXiv | 04_RNA Structure Assessment |
+| 16 | [[inbox/2027-01-02-biorxiv-2026.12.21.775736|OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families]] | bioRxiv | 09_Datasets & Databases |
+| 12 | [[inbox/2027-01-02-arxiv-2612.49778|Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning]] | arXiv | 02_RNA Structure |
+| 8 | [[inbox/2027-01-02-pubmed-43264135|Mapping global transcript isoform landscapes of influenza A virus infection and interferon stimulation reveals RNA-binding protein networks associated with immune remodeling.]] | PubMed | 09_Datasets & Databases |
+| 5 | [[inbox/2027-01-02-pubmed-43264387|A proposed framework to evaluate high-level taxonomy annotation accuracy in small subunit ribosomal (16S) DNA databases.]] | PubMed | 02_RNA Structure |
+| 4 | [[inbox/2027-01-02-pubmed-43263045|Fine mapping and functional validation of PLA2 and characterization of the pla2-3 allele affecting leaf initiation rate in rice (Oryza sativa L.).]] | PubMed | 01_RNA Biology |
 
 ## 2027-01-01（5 篇）
 
@@ -59,16 +70,3 @@ date: 2027-01-01
 |:-:|---|---|---|
 | 4 | [[inbox/2026-12-26-arxiv-2612.40379|Do What You Say: Towards Verifiable Reasoning for Scientific Editing]] | arXiv | 09_Datasets & Databases |
 | 4 | [[inbox/2026-12-26-arxiv-2612.40388|DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma]] | arXiv | 09_Datasets & Databases |
-
-## 2026-12-25（8 篇）
-
-| 分 | 论文 | 来源 | 分类 |
-|:-:|---|---|---|
-| 14 | [[inbox/2026-12-25-pubmed-43236676|Re-analysis of CLAP supports prior evidence of PRC2 as an RNA-binding protein.]] | PubMed | 09_Datasets & Databases |
-| 13 | [[inbox/2026-12-25-pubmed-43234582|An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron location.]] | PubMed | 01_RNA Biology |
-| 11 | [[inbox/2026-12-25-pubmed-43236898|A structure- and thermodynamics-guided workflow for converting riboswitches into ratiometric fluorescent sensors for imaging the intracellular folate pool.]] | PubMed | 05_RNA Sequence Design |
-| 8 | [[inbox/2026-12-25-pubmed-43239872|Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.]] | PubMed | 01_RNA Biology |
-| 8 | [[inbox/2026-12-25-pubmed-43239662|SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions.]] | PubMed | 01_RNA Biology |
-| 5 | [[inbox/2026-12-25-pubmed-43234839|A structured RNA balances DEAD-box RNA helicase function in plant alternative splicing control.]] | PubMed | 02_RNA Structure |
-| 5 | [[inbox/2026-12-25-biorxiv-2026.12.09.772473|Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors]] | bioRxiv | 09_Datasets & Databases |
-| 5 | [[inbox/2026-12-25-pubmed-43234317|Chemical Modifications Underlying the Spikevax COVID-19 Vaccine: A Comprehensive Molecular Review of Nineteen Structural and Biochemical Design Features.]] | PubMed | 00_Reviews |
